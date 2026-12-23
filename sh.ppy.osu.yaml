@@ -89,8 +89,8 @@ modules:
       - install -D -m 644 sh.ppy.osu.appdata.xml /app/share/metainfo/sh.ppy.osu.appdata.xml
     sources:
       - type: file
-        url: https://github.com/ppy/osu/releases/download/2026.1215.0-lazer/osu.AppImage
-        sha256: 2378bce478b69097fe7c9fdd0c9651a50945528f71fe49f578f31f59f9e6a78d
+        url: https://github.com/ppy/osu/releases/download/2026.1223.1-lazer/osu.AppImage
+        sha256: b839857532eece00f74c80863b87fc927bb818312c6e0c89d975de0f83e8993d
         dest-filename: osu.AppImage
         x-checker-data:
           type: json
